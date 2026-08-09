@@ -1,0 +1,14 @@
+{
+    "vm_name": "vm1",
+    "snapshot_task" : {
+        "name" : "vm_snap_management",
+        "trigger_time" : "3:00 AM",
+        "keepCount" : 2
+    },
+    "export_task" : {
+        "name" : "vm_expo_management",
+        "trigger_time" : "3:00 AM",
+        "folder" : "C:\\virtual_machine\\export_folder",
+        "keepCount" : 2
+    }
+}
